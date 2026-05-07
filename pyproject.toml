@@ -1,0 +1,19 @@
+[project]
+name = "hagrids-ml"
+version = "0.1.0"
+description = "Face detection and recognition pipeline for the White Swan Data ML assessment."
+requires-python = ">=3.11,<3.12"
+dependencies = [
+    "deepface>=0.0.93",
+    "tf-keras>=2.16",
+    "tensorflow>=2.16,<2.18",
+    "opencv-python>=4.10",
+    "numpy>=1.26,<2.0",
+    "gdown>=5.2",
+    "tqdm>=4.66",
+    "requests>=2.32",
+    "Pillow>=10.0",
+]
+
+[tool.uv]
+package = false

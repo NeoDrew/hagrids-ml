@@ -216,3 +216,9 @@ __marimo__/
 
 # Streamlit
 .streamlit/secrets.toml
+
+# hagrids-ml
+data/
+output/
+.DS_Store
+
