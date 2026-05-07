@@ -1,5 +1,7 @@
 # hagrids-ml
 
+![clip](clip.png)
+
 Face detection + recognition pipeline.
 
 It takes a Harry Potter video clip, detects every face in every frame, and labels faces
